@@ -1,0 +1,1 @@
+Motorcade is a port of [Automobility](https://www.curseforge.com/minecraft/mc-mods/automobility) by FoundationGames, released under the MIT License. Not affiliated with or endorsed by the original author.
