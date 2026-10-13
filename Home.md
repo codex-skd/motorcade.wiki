@@ -66,3 +66,7 @@ This is `0.0.0-beta.1`, the first public build of the port. It was verified on a
 - [The Guide Book](The-Guide-Book) — the in-game manual that ships with the mod.
 - [Compatibility](Compatibility) — including the multiplayer caveat.
 - [Credits and License](Credits-and-License).
+
+---
+
+Motorcade is a port of [Automobility](https://www.curseforge.com/minecraft/mc-mods/automobility) by FoundationGames, released under the MIT License. Not affiliated with or endorsed by the original author.
