@@ -22,7 +22,7 @@ NeoForge only, and 1.21.1 only.
 | | |
 | --- | --- |
 | Minecraft | 1.21.1 |
-| NeoForge | 21.1.249 or newer |
+| NeoForge | 21.1.259 or newer |
 | Java | 21 |
 | **Vellumli** | **required**, 1.0.0 or newer — it powers the in-game guide book |
 
