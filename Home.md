@@ -13,7 +13,7 @@ Issues: <https://github.com/codex-skd/motorcade/issues>
 
 | Minecraft | Loader | Motorcade | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 0.0.0-beta.1 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 0.0.0-beta.3 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 
 NeoForge only, and 1.21.1 only.
 
